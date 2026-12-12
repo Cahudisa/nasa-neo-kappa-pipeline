@@ -1,0 +1,165 @@
+{
+  "ingested_at_utc": "2026-12-12T05:11:59.478266+00:00",
+  "source": "NASA NeoWs API - feed endpoint",
+  "query_date": "2026-12-12",
+  "raw_response": {
+    "element_count": 3,
+    "links": {
+      "next": "http://api.nasa.gov/neo/rest/v1/feed?start_date=2026-12-13&end_date=2026-12-13&detailed=false&api_key=FXG9y7el6y8k3HftwMpfeRQ7fsQnzDSdwADraQFP",
+      "prev": "http://api.nasa.gov/neo/rest/v1/feed?start_date=2026-12-11&end_date=2026-12-11&detailed=false&api_key=FXG9y7el6y8k3HftwMpfeRQ7fsQnzDSdwADraQFP",
+      "self": "http://api.nasa.gov/neo/rest/v1/feed?start_date=2026-12-12&end_date=2026-12-12&detailed=false&api_key=FXG9y7el6y8k3HftwMpfeRQ7fsQnzDSdwADraQFP"
+    },
+    "near_earth_objects": {
+      "2026-12-12": [
+        {
+          "absolute_magnitude_h": 27.72,
+          "close_approach_data": [
+            {
+              "close_approach_date": "2026-12-12",
+              "close_approach_date_full": "2026-Dec-12 04:55",
+              "epoch_date_close_approach": 1797051300000,
+              "miss_distance": {
+                "astronomical": "0.0117151924",
+                "kilometers": "1752567.829680188",
+                "lunar": "4.5572098436",
+                "miles": "1088995.1519870744"
+              },
+              "orbiting_body": "Earth",
+              "relative_velocity": {
+                "kilometers_per_hour": "15478.4380722946",
+                "kilometers_per_second": "4.2995661312",
+                "miles_per_hour": "9617.6994788655"
+              }
+            }
+          ],
+          "estimated_diameter": {
+            "feet": {
+              "estimated_diameter_max": 55.7217862542,
+              "estimated_diameter_min": 24.9195403784
+            },
+            "kilometers": {
+              "estimated_diameter_max": 0.0169839999,
+              "estimated_diameter_min": 0.0075954757
+            },
+            "meters": {
+              "estimated_diameter_max": 16.9839999068,
+              "estimated_diameter_min": 7.5954756643
+            },
+            "miles": {
+              "estimated_diameter_max": 0.010553365,
+              "estimated_diameter_min": 0.0047196083
+            }
+          },
+          "id": "3550139",
+          "is_potentially_hazardous_asteroid": false,
+          "is_sentry_object": true,
+          "links": {
+            "self": "http://api.nasa.gov/neo/rest/v1/neo/3550139?api_key=FXG9y7el6y8k3HftwMpfeRQ7fsQnzDSdwADraQFP"
+          },
+          "name": "(2010 VQ)",
+          "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3550139",
+          "neo_reference_id": "3550139",
+          "sentry_data": "http://api.nasa.gov/neo/rest/v1/neo/sentry/3550139?api_key=FXG9y7el6y8k3HftwMpfeRQ7fsQnzDSdwADraQFP"
+        },
+        {
+          "absolute_magnitude_h": 21.88,
+          "close_approach_data": [
+            {
+              "close_approach_date": "2026-12-12",
+              "close_approach_date_full": "2026-Dec-12 19:48",
+              "epoch_date_close_approach": 1797104880000,
+              "miss_distance": {
+                "astronomical": "0.2764677202",
+                "kilometers": "41358982.065675974",
+                "lunar": "107.5459431578",
+                "miles": "25699279.7641734812"
+              },
+              "orbiting_body": "Earth",
+              "relative_velocity": {
+                "kilometers_per_hour": "27692.2817892021",
+                "kilometers_per_second": "7.692300497",
+                "miles_per_hour": "17206.9069817406"
+              }
+            }
+          ],
+          "estimated_diameter": {
+            "feet": {
+              "estimated_diameter_max": 820.3988255998,
+              "estimated_diameter_min": 366.8935085404
+            },
+            "kilometers": {
+              "estimated_diameter_max": 0.250057554,
+              "estimated_diameter_min": 0.1118291378
+            },
+            "meters": {
+              "estimated_diameter_max": 250.057554041,
+              "estimated_diameter_min": 111.8291378246
+            },
+            "miles": {
+              "estimated_diameter_max": 0.1553785124,
+              "estimated_diameter_min": 0.0694873832
+            }
+          },
+          "id": "3653472",
+          "is_potentially_hazardous_asteroid": false,
+          "is_sentry_object": false,
+          "links": {
+            "self": "http://api.nasa.gov/neo/rest/v1/neo/3653472?api_key=FXG9y7el6y8k3HftwMpfeRQ7fsQnzDSdwADraQFP"
+          },
+          "name": "(2013 VQ4)",
+          "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3653472",
+          "neo_reference_id": "3653472"
+        },
+        {
+          "absolute_magnitude_h": 20.32,
+          "close_approach_data": [
+            {
+              "close_approach_date": "2026-12-12",
+              "close_approach_date_full": "2026-Dec-12 13:55",
+              "epoch_date_close_approach": 1797083700000,
+              "miss_distance": {
+                "astronomical": "0.4364036725",
+                "kilometers": "65285059.866177575",
+                "lunar": "169.7610286025",
+                "miles": "40566255.118597535"
+              },
+              "orbiting_body": "Earth",
+              "relative_velocity": {
+                "kilometers_per_hour": "46412.581986157",
+                "kilometers_per_second": "12.892383885",
+                "miles_per_hour": "28838.973512454"
+              }
+            }
+          ],
+          "estimated_diameter": {
+            "feet": {
+              "estimated_diameter_max": 1682.7710426231,
+              "estimated_diameter_min": 752.5580883747
+            },
+            "kilometers": {
+              "estimated_diameter_max": 0.5129085974,
+              "estimated_diameter_min": 0.229379698
+            },
+            "meters": {
+              "estimated_diameter_max": 512.9085973785,
+              "estimated_diameter_min": 229.3796979965
+            },
+            "miles": {
+              "estimated_diameter_max": 0.3187065281,
+              "estimated_diameter_min": 0.1425298923
+            }
+          },
+          "id": "3753023",
+          "is_potentially_hazardous_asteroid": false,
+          "is_sentry_object": false,
+          "links": {
+            "self": "http://api.nasa.gov/neo/rest/v1/neo/3753023?api_key=FXG9y7el6y8k3HftwMpfeRQ7fsQnzDSdwADraQFP"
+          },
+          "name": "(2016 JH17)",
+          "nasa_jpl_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3753023",
+          "neo_reference_id": "3753023"
+        }
+      ]
+    }
+  }
+}
